@@ -1,4 +1,4 @@
-This is a simple module suitable for SPT 4.1.X
+This is a simple module suitable for SPT 
 
 It allows you to safely and quickly leave the battlefield by binding a shortcut key
 
